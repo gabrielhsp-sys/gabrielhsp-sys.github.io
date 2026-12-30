@@ -65,7 +65,7 @@ export const statusLabel = (value: string) => statusLabels[value as (typeof stat
 // para continuar verdadeiro depois que o semestre virar.
 export const profile = {
   course: "Ciência da Computação (bacharelado)",
-  term: "4º período em 2026/2",
+  term: "5º período",
   institution: "UNIFAL-MG",
   city: "Alfenas, MG",
   seeking: "Estágio",

@@ -9,7 +9,7 @@ visibility: public
 publishedAt: 2025-06-16
 updatedAt: 2026-09-24
 startedAt: "2025-06"
-tags: [Next.js, TypeScript, MDX, acessibilidade, GitHub Pages]
+tags: [Next.js, TypeScript, MDX, acessibilidade, Cloudflare Pages]
 related: [academic-system, fedora-post-install]
 github: https://github.com/gabrielhsp-sys/gabrielhsp-sys.github.io
 featured: true
@@ -44,7 +44,7 @@ nenhum projeto simplesmente não vira rota, e volta sozinha no dia em que recebe
   <Step title="Validação">o build confere o frontmatter com Zod e as relações entre projetos</Step>
   <Step title="Derivados">rotas, busca, sitemap, feed e imagem de compartilhamento</Step>
   <Step title="Conferência">um script lê o site exportado e confere áreas e páginas</Step>
-  <Step title="Publicação">só a pasta out/ vai para o GitHub Pages</Step>
+  <Step title="Publicação">só a pasta out/ vai para o Cloudflare Pages</Step>
 </Flow>
 
 **A personalidade vive por cima.** Animação de entrada, sons sintetizados em Web
@@ -61,8 +61,8 @@ publicado automaticamente — não é uma flag em dado já enviado ao GitHub.
 
 Next.js 16 com App Router e `output: export`, React 19, TypeScript estrito,
 Tailwind CSS 4 com CSS autoral, MDX validado com Zod, Phosphor Icons. Publicado no
-GitHub Pages por GitHub Actions, que roda lint, testes de conteúdo e build antes de
-enviar — e verifica a exportação depois.
+Cloudflare Pages após lint, testes de conteúdo e build — com verificação da
+exportação antes do envio.
 
 Zero JavaScript de terceiros para animação ou som: os efeitos são Web Audio e CSS
 escritos aqui.

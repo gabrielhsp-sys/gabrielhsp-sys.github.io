@@ -424,7 +424,7 @@ function SiteChrome({ updated, children }: ChromeProps) {
           out("  Linux, dnf5, documentação técnica verificável"),
           { kind: "out", text: "" },
           { kind: "good", text: "WEB & INTERFACES" },
-          out("  Next.js, React, TypeScript, MDX, acessibilidade, GitHub Pages"),
+          out("  Next.js, React, TypeScript, MDX, acessibilidade, Cloudflare Pages"),
           { kind: "out", text: "" },
           { kind: "good", text: "ACADÊMICO" },
           out("  C, C++, Java, Prolog, SQL — graduação em curso na UNIFAL-MG"),

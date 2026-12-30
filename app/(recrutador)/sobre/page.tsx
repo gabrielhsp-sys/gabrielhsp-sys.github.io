@@ -41,7 +41,7 @@ const craft = [
     line: "Interfaces rápidas, acessíveis e sem firula que atrapalhe.",
     body:
       "Sites estáticos em Next.js e TypeScript, conteúdo versionado em Markdown e validado no build. Contraste verificado contra a WCAG, navegação completa por teclado e movimento que respeita quem pediu menos movimento.",
-    stack: ["Next.js", "React", "TypeScript", "MDX", "Tailwind", "WCAG", "GitHub Pages"],
+    stack: ["Next.js", "React", "TypeScript", "MDX", "Tailwind", "WCAG", "Cloudflare Pages"],
   },
   {
     area: "academico" as const,
